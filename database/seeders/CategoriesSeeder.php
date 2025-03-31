@@ -45,28 +45,28 @@ class CategoriesSeeder extends Seeder
                 'image' => 'cat1.png',
             ],
             [
-                'name' => "Head Phones",
-                'slug' => Str::slug("Head Phones"),
+                'name' => "Head Phones 2",
+                'slug' => Str::slug("Head Phones 2"),
                 'image' => 'cat2.png',
             ],
             [
-                'name' => "Smart Watch",
-                'slug' => Str::slug("Smart Watch"),
+                'name' => "Smart Watch 2",
+                'slug' => Str::slug("Smart Watch 2"),
                 'image' => 'cat4.png',
             ],
             [
-                'name' => "Cameras",
-                'slug' => Str::slug("Cameras"),
+                'name' => "Cameras 2",
+                'slug' => Str::slug("Cameras 2"),
                 'image' => 'cat3.png',
             ],
             [
-                'name' => "Hot off Power",
-                'slug' => Str::slug("Hot off Power"),
+                'name' => "Hot off Power 2",
+                'slug' => Str::slug("Hot off Power 2"),
                 'image' => 'cat5.png',
             ],
             [
-                'name' => "Gaming",
-                'slug' => Str::slug("Gaming"),
+                'name' => "Gaming 2",
+                'slug' => Str::slug("Gaming 2"),
                 'image' => 'cat1.png',
             ],
         ];
