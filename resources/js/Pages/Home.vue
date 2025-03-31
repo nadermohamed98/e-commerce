@@ -19,16 +19,16 @@ const newArrivalProductsData = ref([]);
 
 onMounted(async () => {
     try {
-        const response = await axios.get('http://127.0.0.1:8000/api/header');
+        const response = await axios.get('/api/header');
         headerData.value = response.data;
 
-        const productResponse = await axios.get('http://127.0.0.1:8000/api/products'); // Added 'await'
+        const productResponse = await axios.get('/api/products'); // Added 'await'
         productsData.value = productResponse.data.data ?? [];
 
-        const bestSellingProductResponse = await axios.get('http://127.0.0.1:8000/api/products?sort=best_selling'); // Added 'await'
+        const bestSellingProductResponse = await axios.get('/api/products?sort=best_selling'); // Added 'await'
         bestSellingProductsData.value = bestSellingProductResponse.data.data ?? [];
 
-        const newArrivalProductResponse = await axios.get('http://127.0.0.1:8000/api/products?sort=new_arrivals'); // Added 'await'
+        const newArrivalProductResponse = await axios.get('/api/products?sort=new_arrivals'); // Added 'await'
         newArrivalProductsData.value = newArrivalProductResponse.data.data ?? [];
     } catch (error) {
         console.error('Error fetching data:', error);

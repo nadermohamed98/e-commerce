@@ -11,7 +11,7 @@ const loading = ref(false);
 const headerData = ref({});
 
 onMounted(async () => {
-    const response = await axios.get('http://127.0.0.1:8000/api/header');
+    const response = await axios.get('/api/header');
     headerData.value = response.data;
 });
 

@@ -9,9 +9,9 @@ const props = defineProps({
 const toggleFavorite = async (id) => {
     try {
         if(!props.product.is_favorite){
-            const response = await axios.post(`http://127.0.0.1:8000/api/products/${id}/favorite`,[]);
+            const response = await axios.post(`/api/products/${id}/favorite`,[]);
         }else{
-            const response = await axios.delete(`http://127.0.0.1:8000/api/products/${id}/favorite`,[]);
+            const response = await axios.delete(`/api/products/${id}/favorite`,[]);
         }
         props.product.is_favorite = !props.product.is_favorite
     } catch (error) {
