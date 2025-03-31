@@ -13,6 +13,11 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
+        User::create([
+            'name' => 'Nader Mohamed',
+            'email' => 'nader@gmail.com',
+            'password' => bcrypt('123456'),
+        ]);
         $this->call([
             CategoriesSeeder::class,
             ProductsSeeder::class,
