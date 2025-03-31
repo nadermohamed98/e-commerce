@@ -23,6 +23,7 @@ class ProductsSeeder extends Seeder
                 'price' => 299.99,
                 'sale_price' => 249.99,
                 'stock' => 50,
+                'total_sale' => rand(1,100),
             ],
             [
                 'category_id' => 2, 
@@ -33,6 +34,7 @@ class ProductsSeeder extends Seeder
                 'price' => 599.99,
                 'sale_price' => 599.99,
                 'stock' => 30,
+                'total_sale' => rand(1,100),
             ],
             [
                 'category_id' => 3, 
@@ -43,6 +45,7 @@ class ProductsSeeder extends Seeder
                 'price' => 349.99,
                 'sale_price' => 299.99,
                 'stock' => 20,
+                'total_sale' => rand(1,100),
             ],
             [
                 'category_id' => 4, 
@@ -53,6 +56,7 @@ class ProductsSeeder extends Seeder
                 'price' => 199.99,
                 'sale_price' => 179.99,
                 'stock' => 40,
+                'total_sale' => rand(1,100),
             ],
             [
                 'category_id' => 5, 
@@ -63,6 +67,7 @@ class ProductsSeeder extends Seeder
                 'price' => 149.99,
                 'sale_price' => 129.99,
                 'stock' => 35,
+                'total_sale' => rand(1,100),
             ],
             [
                 'category_id' => 6, 
@@ -73,6 +78,7 @@ class ProductsSeeder extends Seeder
                 'price' => 199.99,
                 'sale_price' => 179.99,
                 'stock' => 45,
+                'total_sale' => rand(1,100),
             ],
             [
                 'category_id' => 1, 
@@ -83,6 +89,7 @@ class ProductsSeeder extends Seeder
                 'price' => 999.99,
                 'sale_price' => 899.99,
                 'stock' => 15,
+                'total_sale' => rand(1,100),
             ],
             [
                 'category_id' => 2, 
@@ -93,6 +100,7 @@ class ProductsSeeder extends Seeder
                 'price' => 129.99,
                 'sale_price' => 109.99,
                 'stock' => 50,
+                'total_sale' => rand(1,100),
             ],
             [
                 'category_id' => 3, 
@@ -103,6 +111,7 @@ class ProductsSeeder extends Seeder
                 'price' => 79.99,
                 'sale_price' => 69.99,
                 'stock' => 60,
+                'total_sale' => rand(1,100),
             ],
             [
                 'category_id' => 4, 
@@ -113,6 +122,7 @@ class ProductsSeeder extends Seeder
                 'price' => 99.99,
                 'sale_price' => 89.99,
                 'stock' => 70,
+                'total_sale' => rand(1,100),
             ],
             [
                 'category_id' => 5, 
@@ -123,6 +133,7 @@ class ProductsSeeder extends Seeder
                 'price' => 59.99,
                 'sale_price' => 49.99,
                 'stock' => 80,
+                'total_sale' => rand(1,100),
             ],
             [
                 'category_id' => 6, 
@@ -133,6 +144,7 @@ class ProductsSeeder extends Seeder
                 'price' => 129.99,
                 'sale_price' => 119.99,
                 'stock' => 25,
+                'total_sale' => rand(1,100),
             ],
         ];
 
