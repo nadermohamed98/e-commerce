@@ -13,6 +13,7 @@ import ProductCardSkeleton from '@/Components/Skeleton/ProductCardSkeleton.vue';
 import CategoryCardSkeleton from '@/Components/Skeleton/CategoryCardSkeleton.vue';
 import WidgetCardSkeleton from '@/Components/Skeleton/WidgetCardSkeleton.vue';
 import BannerSkeleton from '@/Components/Skeleton/BannerSkeleton.vue';
+import Breadcrumb from '@/Components/Breadcrumb.vue';
 
 // Separate Isloading states
 const headerIsLoading = ref(true);
@@ -100,7 +101,7 @@ onMounted(() => {
     <NavBar :brandName="headerData?.data?.brand_name" :navLinks="headerData?.data?.links" />
     <MainMenu />
 
-    <div class="max-w-7xl mx-auto px-4">
+    <div class="max-w-7xl mx-auto px-4">        
         <!-- Featured Products -->
         <div>
             <hr />

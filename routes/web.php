@@ -18,6 +18,14 @@ Route::get('/dashboard', function () {
     return Inertia::render('Dashboard');
 })->middleware(['auth', 'verified'])->name('dashboard');
 
+Route::get('/about-us',function(){
+    return Inertia::render('AboutUs');
+});
+
+Route::get('/contact-us',function(){
+    return Inertia::render('ContactUs');
+});
+
 Route::middleware('auth')->group(function () {
     Route::get('/messages',function(){
         return Inertia::render('Chat/MessagesList');
