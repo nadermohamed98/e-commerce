@@ -19,6 +19,9 @@ class DatabaseSeeder extends Seeder
             'password' => bcrypt('123456'),
         ]);
         $this->call([
+            CouponSeeder::class,
+            HeaderSeeder::class,
+            HeaderLinksSeeder::class,
             CategoriesSeeder::class,
             ProductsSeeder::class,
         ]);
